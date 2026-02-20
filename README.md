@@ -1,5 +1,5 @@
 ## Hi there 👋
-# Hi there, I'm Ahmad Al-Rifai 👋
+# I'm Ahmad Al-Rifai 👋
 
 **Computer Science Student @ Hochschule Coburg | Passionate about Automotive Software, HMI & Machine Learning**
 
@@ -11,7 +11,7 @@ Ich bin Informatik-Student mit einem starken Fokus auf objektorientierte Softwar
 - 🎯 Ich bin offen für Werkstudentenjobs und Praktika im Bereich Softwareentwicklung oder Data Science.
 
 ### 🛠️ Tech Stack & Tools
-- **Languages:** Java (Ergänze hier evtl. Python, falls du das für ML nutzt)
+- **Languages:** Java, Python
 - **Architecture & Design:** Objektorientierte Programmierung (OOP), MVC-Pattern, UML-Modellierung
 - **Tools:** Git, GitHub, IntelliJ IDEA, draw.io
 - **Testing:** Unit Testing & Automatisierte Testszenarien
