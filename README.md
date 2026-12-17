@@ -1,22 +1,24 @@
 ## Hi there 👋
 # I'm Ahmad Al-Rifai 👋
 
-**Computer Science Student @ Hochschule Coburg | Passionate about Automotive Software, HMI & Machine Learning**
+**Computer Science Student @ Hochschule Coburg | Working Student (HMI) @ e.solutions GmbH | Passionate about Automotive Software, HMI & Machine Learning**
 
-Ich bin Informatik-Student mit einem starken Fokus auf objektorientierte Softwareentwicklung, Systemarchitektur und intelligente Algorithmen. Mein besonderes Interesse gilt der Automobilbranche (Diagnosesysteme & HMI) sowie dem weiten Feld des Machine Learning.
+Ich bin Informatik-Student und arbeite parallel als Werkstudent in der HMI-Softwareentwicklung im Automotive-Bereich. Mein Fokus liegt auf objektorientierter Softwareentwicklung, Systemarchitektur, Performance-Analyse sowie intelligenten Algorithmen und Machine Learning.
 
 ### 🚀 About Me
-- 🌱 Ich studiere aktuell Informatik an der Hochschule Coburg.
-- 💻 Mein Fokus liegt auf **Java**, **Software Engineering (UML)** und **Machine Learning**.
-- 🎯 Ich bin offen für Werkstudentenjobs und Praktika im Bereich Softwareentwicklung oder Data Science.
+- 💼 Ich arbeite aktuell als **Werkstudent in der HMI-Softwareentwicklung** bei der **e.solutions GmbH** (Android Automotive OS / AOSP).
+- 🌱 Ich studiere Informatik an der **Hochschule Coburg**.
+- 💻 Mein Fokus liegt auf **Kotlin**, **Java**, **Android Automotive (AOSP)**, **Software Engineering (UML)** und **Machine Learning**.
+- 🎯 Ziel: Praxisnahe, performante Softwarelösungen für die Automobilbranche und datengetriebene Systeme entwickeln.
 
 ### 🛠️ Tech Stack & Tools
-- **Languages:** Java, Python
+- **Languages:** Kotlin, Java, Python
+- **Automotive & Mobile:** Android Automotive OS (AOSP), RxJava, ADB, Perfetto
 - **Architecture & Design:** Objektorientierte Programmierung (OOP), MVC-Pattern, UML-Modellierung
-- **Tools:** Git, GitHub, IntelliJ IDEA, draw.io
+- **Tools & OS:** Git, GitHub, IntelliJ IDEA, Android Studio, Linux, draw.io
 - **Testing:** Unit Testing & Automatisierte Testszenarien
 - **Future Focus:** Machine Learning & Data Processing
 
 ### 📫 How to reach me
-- **LinkedIn:** (https://www.linkedin.com/in/ahmad-alrifai-0592ab244/)
-- **Email:** (ahmadalrifai73@gmail.com)
+- **LinkedIn:** [Ahmad Al-Rifai](https://www.linkedin.com/in/ahmad-alrifai-0592ab244/)
+- **Email:** [ahmadalrifai73@gmail.com](mailto:ahmadalrifai73@gmail.com)
